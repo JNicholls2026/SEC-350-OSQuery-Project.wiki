@@ -42,3 +42,13 @@ Run without arguments to go to the shell prompt
 osqueryi
 ```
 
+## Wazuh Config
+
+Enabling Osquery on Wazuh
+
+1. Open the Wazuh Dashboard
+
+Wazuh - Settings - Modules
+
+2. Scroll Down and under Threat Detection and Response enable Osquery:
+
