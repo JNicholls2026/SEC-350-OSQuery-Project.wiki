@@ -73,6 +73,10 @@ osqueryi
 
 ![image](https://github.com/user-attachments/assets/bf3c0d32-7441-42ed-b4d3-d5df7b8b856a)
 
+
+***
+## Wazuh installtion
+
 ![image](https://github.com/user-attachments/assets/f40780ef-7ce5-468d-9099-ea9e221eb2f2)
 
 ![image](https://github.com/user-attachments/assets/87ebc576-92c0-48e3-a48d-73ff63de69a4)
