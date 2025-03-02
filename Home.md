@@ -1,5 +1,28 @@
 # Overview and Pros + Cons
 
+## Pros
+
+### Visibility
+
+### Compliance
+
+### Standardization
+
+### Security
+
+### Wazuh
+
+## Cons
+
+### Pain to Implement
+
+### High Data Storage Costs
+
+### Complex
+
+### Resource Impact
+
+
 # Configuration Guide
 
 ## web01 Install
