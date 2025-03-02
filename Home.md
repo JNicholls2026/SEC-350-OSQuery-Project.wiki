@@ -41,6 +41,7 @@ Run without arguments to go to the shell prompt
 ```
 osqueryi
 ```
+## Osquery Daemon Config 
 
 ## Wazuh Config
 
