@@ -79,14 +79,14 @@ osqueryi
 
 ![image](https://github.com/user-attachments/assets/9893f8bb-7bc0-4b6a-adbf-f6153804cd56)
 
-![image](https://github.com/user-attachments/assets/49325b48-ebdd-4e95-8640-db6f16452f93)
+
 
 ![image](https://github.com/user-attachments/assets/5362ceb9-0684-4b63-b603-c1066a0d64ef)
 
 
 
 ## Osquery Daemon Config 
-
+![image](https://github.com/user-attachments/assets/49325b48-ebdd-4e95-8640-db6f16452f93)
 ## Wazuh Config
 
 Enabling Osquery on Wazuh
